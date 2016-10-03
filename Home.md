@@ -34,14 +34,14 @@ Performs concurrent operations according to the amount of threads declared betwe
 7. Results of integration: (https://youtu.be/Pw1Pi7zBXUk)
 
 ####Expression
-  a. The expression indicates the function used.
-  b. The integration limits.
-  c. the amount of repeated calculations (Amount of Riemman rectangles used).
-  d. The amount of threads used.
+* The expression indicates the function used.
+* The integration limits.
+* The amount of repeated calculations (Amount of Riemman rectangles used).
+* The amount of threads used.
 
 ####Results
-  a. The results consists in two the approximated value by summing the areas of the sub-range rectangles.
-  b. The actual value calculated using Techniques of Integration for the specified function.
+* The results consists in two the approximated value by summing the areas of the sub-range rectangles.
+* The actual value calculated using Techniques of Integration for the specified function.
 
 With these two values we can see how the approximation improves accordingly with the amount of repeatitions used.
 
