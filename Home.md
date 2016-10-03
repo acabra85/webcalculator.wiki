@@ -25,7 +25,9 @@ As the amount of sub-ranges increases also does the accuracy of the resultant ar
 ### Operations Running Concurrently
 Performs concurrent operations according to the amount of threads declared between (0 - 15).
 
-1. To access the Integral 
+1. To access the Integral click the 'integral tab': ()
+2. Choose the parameters for every field: ()
+3. Click 'Calculate integral' button: ()
 
 ## ERROR HANDLING
 1. Invalid Expressions: Produce an error pop up at the bottom lasting a few seconds (https://youtu.be/A2SJqfvB7Wc)
