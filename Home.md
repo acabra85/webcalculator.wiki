@@ -1,1 +1,5 @@
 Welcome to the webcalculator wiki!
+
+## BASIC CALCULATOR
+## INTEGRAL CALCULATOR
+## CALCULATION HISTORY
