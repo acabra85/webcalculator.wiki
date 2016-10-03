@@ -25,9 +25,25 @@ As the amount of sub-ranges increases also does the accuracy of the resultant ar
 ### Operations Running Concurrently
 Performs concurrent operations according to the amount of threads declared between (0 - 15).
 
-1. To access the Integral click the 'integral tab': ()
-2. Choose the parameters for every field: ()
-3. Click 'Calculate integral' button: ()
+1. To access the Integral click the 'integral tab': (https://youtu.be/y1g-uG6VVzM)
+2. Choose the parameters for every field: (https://youtu.be/F5dqKEhvoe0)
+3. Click 'Calculate integral' button: (https://youtu.be/7gGTznYCURQ)
+4. Improving approximation accuracy: (https://youtu.be/sU6hCdXw67Q)
+  a. More accuracy: (https://youtu.be/e7PzCcBB6dg)
+  b. Maximum accuracy: (https://youtu.be/tTQrIwFBu88)
+7. Results of integration: (https://youtu.be/Pw1Pi7zBXUk)
+
+####Expression
+  a. The expression indicates the function used.
+  b. The integration limits.
+  c. the amount of repeated calculations (Amount of Riemman rectangles used).
+  d. The amount of threads used.
+
+####Results
+  a. The results consists in two the approximated value by summing the areas of the sub-range rectangles.
+  b. The actual value calculated using Techniques of Integration for the specified function.
+
+With these two values we can see how the approximation improves accordingly with the amount of repeatitions used.
 
 ## ERROR HANDLING
 1. Invalid Expressions: Produce an error pop up at the bottom lasting a few seconds (https://youtu.be/A2SJqfvB7Wc)
