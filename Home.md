@@ -31,7 +31,7 @@ Performs concurrent operations according to the amount of threads declared betwe
 4. Improving approximation accuracy: (https://youtu.be/sU6hCdXw67Q)
   a. More accuracy: (https://youtu.be/e7PzCcBB6dg)
   b. Maximum accuracy: (https://youtu.be/tTQrIwFBu88)
-7. Results of integration: (https://youtu.be/Pw1Pi7zBXUk)
+7. Results of integration: (https://youtu.be/Pw1Pi7zBXUk)[![https://gyazo.com/10fd71a149878ca7679ba9cd57766173](https://i.gyazo.com/10fd71a149878ca7679ba9cd57766173.gif)](https://gyazo.com/10fd71a149878ca7679ba9cd57766173)
 
 ####Expression
 * The expression indicates the function used.
